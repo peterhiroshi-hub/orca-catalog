@@ -1,0 +1,58 @@
+name: Validate Orca Catalog
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify orca-catalog.json integrity and image SHA-256 hashes
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const crypto = require("node:crypto");
+            const path = require("node:path");
+            const cat = JSON.parse(fs.readFileSync("orca-catalog.json", "utf8"));
+            if (cat.catalogVersion !== 2) throw new Error("catalogVersion must be 2");
+            if (!cat.name || !cat.owner || !Array.isArray(cat.plugins) || cat.plugins.length === 0) {
+              throw new Error("Invalid catalog top-level fields");
+            }
+            const seenIds = new Set();
+            for (const p of cat.plugins) {
+              if (!/^[a-z0-9]+(?:-[a-z0-9]+)*\.[a-z0-9]+(?:-[a-z0-9]+)*$/.test(p.id)) {
+                throw new Error("Invalid plugin id: " + p.id);
+              }
+              if (seenIds.has(p.id)) throw new Error("Duplicate plugin id: " + p.id);
+              seenIds.add(p.id);
+              if (!p.source?.url || !Array.isArray(p.releases) || p.releases.length === 0) {
+                throw new Error("Missing source or releases for " + p.id);
+              }
+              const seenVersions = new Set();
+              for (const r of p.releases) {
+                if (seenVersions.has(r.version)) throw new Error("Duplicate version " + r.version + " for " + p.id);
+                seenVersions.add(r.version);
+                if (!/^[0-9a-f]{40}$/.test(r.commit)) throw new Error("Invalid commit SHA for " + p.id + "@" + r.version);
+                if (!/^[0-9a-f]{64}$/.test(r.contentHash)) throw new Error("Invalid contentHash for " + p.id + "@" + r.version);
+                const imgs = [];
+                if (r.images?.icon) imgs.push(r.images.icon);
+                if (r.images?.cover) imgs.push(r.images.cover);
+                if (Array.isArray(r.images?.screenshots)) imgs.push(...r.images.screenshots);
+                for (const img of imgs) {
+                  const full = path.resolve(img.path);
+                  if (!fs.existsSync(full)) throw new Error("Missing image file: " + img.path);
+                  const digest = crypto.createHash("sha256").update(fs.readFileSync(full)).digest("hex");
+                  if (digest !== img.sha256) {
+                    throw new Error("SHA-256 mismatch for " + img.path + ": got " + digest + ", expected " + img.sha256);
+                  }
+                }
+              }
+            }
+            console.log("CATALOG_VALID_OK:", { plugins: cat.plugins.length });
+          '
