@@ -23,7 +23,7 @@ Once installed from this catalog, routine version updates from the same reposito
 
 | Plugin ID | Latest Version | Description |
 | :--- | :--- | :--- |
-| `peterhiroshi-hub.cyber-hq-radar` | `0.4.0` | All-in-one cyberpunk fleet command dashboard for Orca: live Bots, multi-host workers, real-time CPU/RAM/Disk/GPU gauges, engine mix icons, fullscreen wallboard, and 1080p video export. |
+| `peterhiroshi-hub.cyber-hq-radar` | `0.6.2` | All-in-one cyberpunk fleet command dashboard for Orca: wide Bot & Host lanes with flat Squad drag-and-drop & 12-color picker, universal progress % badges, DEFCON Readiness HUD, Ops Feed, Alert Desk, Needs You Inspector, multi-host CPU/RAM/Disk/GPU gauges, fullscreen wallboard, and 1080p video export. |
 
 ## Publishing a New Plugin Release to This Catalog
 
