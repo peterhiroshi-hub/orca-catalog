@@ -10,15 +10,91 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/peterhiroshi-hub/cyber-hq-radar.git",
-        "ref": "v0.6.5"
+        "ref": "v0.6.6"
       },
-      "description": "All-in-one Cyberpunk x Matrix fleet command dashboard for Orca: strict 1-column zero-occlusion host/worker layout, instant [D] FIT SCREEN (per-bay CSS zoom auto-fit with zero scrollbars) / SCROLL 1:1 (unified single-page scroll with sticky viewport-centered radar), smart worker signal folding, scroll-aware conduits, Matrix phosphor digital rain, [1/2/3/N/D/M] hotkeys, flat Squad drag-and-drop, DEFCON Readiness HUD, Ops Feed, Alert Desk, Needs You Inspector, multi-host gauges, wallboard, and 1080p video export.",
+      "description": "All-in-one Cyberpunk x Matrix fleet command dashboard for Orca: strict 1-column zero-occlusion host/worker layout, instant [D] FIT SCREEN / SCROLL 1:1, smart worker signal folding, scroll-aware conduits, Matrix phosphor digital rain, [1/2/3/N/D/M] hotkeys, flat Squad drag-and-drop, DEFCON Readiness HUD, Ops Feed, Alert Desk, Needs You Inspector, multi-host gauges, wallboard, and zero-stutter v0.6.6-synced 1080p cinema video export.",
       "categories": [
         "panels",
         "commands",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.6.6",
+          "commit": "512ed2618604fdf4d09c6d42e817872d134c070a",
+          "contentHash": "dcca5adcebdcbf142a9d5456bd2f35c0691af7acebb6051f6c317f47c7d65f65",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Cyber HQ Radar",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Cyber HQ Radar"
+            },
+            {
+              "kind": "commands",
+              "name": "Cyber HQ: Refresh Fleet Radar"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "HQ · Booting"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/peterhiroshi-hub.cyber-hq-radar/icon.png",
+              "alt": "Cyber HQ Radar",
+              "sha256": "db40659ec2b4af703284fc94c0dedbcef6ee673646b2263c1664faddb9c69f45",
+              "width": 512,
+              "height": 512
+            },
+            "cover": {
+              "path": "assets/peterhiroshi-hub.cyber-hq-radar/cover.png",
+              "alt": "Cyber HQ Radar dashboard showing live Orca Bots, 5 AI engine icons, animated mesh conduits, and host CPU/RAM/Disk/GPU gauges",
+              "sha256": "b3434d98c47447058dff99dbfc4f89cb1ab3c3965d48cf08edd1de3fc1fbcade",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/peterhiroshi-hub.cyber-hq-radar/cover.png",
+                "alt": "All-in-one 3-layer live fleet topology with Bot brains, Engine Mix chart, and real-time host gauges",
+                "sha256": "b3434d98c47447058dff99dbfc4f89cb1ab3c3965d48cf08edd1de3fc1fbcade",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/peterhiroshi-hub.cyber-hq-radar/screenshot-spotlight.png",
+                "alt": "Interactive spotlight mode pinning a GPU node to isolate its dispatching Bots and active worker conduits",
+                "sha256": "e611cbe64cb565c91ff1e29fb7e7f16f2885cc8a03b05cf7c3a2fdd6df457586",
+                "width": 1440,
+                "height": 900
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/peterhiroshi-hub/cyber-hq-radar",
+          "updatedAt": "2026-12-09T04:09:19.204Z"
+        },
         {
           "version": "0.6.5",
           "commit": "45b8b1609cee3aba64a03047f5ec26cb059eb1f6",

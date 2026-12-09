@@ -23,7 +23,7 @@ Once installed from this catalog, routine version updates from the same reposito
 
 | Plugin ID | Latest Version | Description |
 | :--- | :--- | :--- |
-| `peterhiroshi-hub.cyber-hq-radar` | `0.6.5` | All-in-one Cyberpunk x Matrix fleet command dashboard for Orca: strict 1-column zero-occlusion host/worker layout, instant [D] FIT SCREEN (per-bay CSS zoom auto-fit with zero scrollbars) / SCROLL 1:1 (unified single-page scroll with sticky viewport-centered radar), smart worker signal folding, scroll-aware conduits, Matrix phosphor digital rain, [1/2/3/N/D/M] hotkeys, flat Squad drag-and-drop, DEFCON Readiness HUD, Ops Feed, Alert Desk, Needs You Inspector, multi-host gauges, wallboard, and 1080p video export. |
+| `peterhiroshi-hub.cyber-hq-radar` | `0.6.6` | All-in-one Cyberpunk x Matrix fleet command dashboard for Orca: strict 1-column zero-occlusion host/worker layout, instant [D] FIT SCREEN / SCROLL 1:1, smart worker signal folding, scroll-aware conduits, Matrix phosphor digital rain, [1/2/3/N/D/M] hotkeys, flat Squad drag-and-drop, DEFCON Readiness HUD, Ops Feed, Alert Desk, Needs You Inspector, multi-host gauges, wallboard, and zero-stutter v0.6.6-synced 1080p cinema video export. |
 
 ## Publishing a New Plugin Release to This Catalog
 
