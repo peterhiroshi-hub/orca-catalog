@@ -23,7 +23,7 @@ Once installed from this catalog, routine version updates from the same reposito
 
 | Plugin ID | Latest Version | Description |
 | :--- | :--- | :--- |
-| `peterhiroshi-hub.cyber-hq-radar` | `0.6.8` | All-in-one Cyberpunk x Matrix x Gundam/EVA MAGI Central Command OS dashboard for Orca: toggleable [H] MAGI Consensus Triad, AT-Field hexagonal radar, NERV Pattern Amber hazard chevrons, target-lock reticles, Synchro oscilloscope, one-click [F] AUTO adaptive screen resolution (65%-180%), strict 1-column zero-occlusion layout, multi-modal UI zoom (0.50x-2.00x), [D] FIT SCREEN / SCROLL 1:1, smart worker folding, Matrix digital rain, flat Squad drag-and-drop, DEFCON Readiness HUD, Ops Feed, Alert Desk, Needs You Inspector, multi-host gauges, wallboard, and zero-stutter 1080p cinema video export. |
+| `peterhiroshi-hub.cyber-hq-radar` | `0.6.9` | All-in-one Cyberpunk x Matrix x Gundam/EVA MAGI Central Command OS dashboard for Orca: toggleable [H] MAGI Consensus Triad, AT-Field hexagonal radar, NERV Pattern Amber hazard chevrons, target-lock reticles, flicker-free Synchro oscilloscope, one-click [F] AUTO adaptive screen resolution (65%-180%), strict 1-column zero-occlusion layout, multi-modal UI zoom (0.50x-2.00x), [D] FIT SCREEN / SCROLL 1:1, smart worker folding, Matrix digital rain, flat Squad drag-and-drop, DEFCON Readiness HUD, Ops Feed, Alert Desk, Needs You Inspector, multi-host gauges, wallboard, and deterministic zero-stutter WebCodecs CFR MP4 1080p cinema export. |
 
 ## Publishing a New Plugin Release to This Catalog
 
