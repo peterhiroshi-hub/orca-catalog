@@ -23,7 +23,7 @@ Once installed from this catalog, routine version updates from the same reposito
 
 | Plugin ID | Latest Version | Description |
 | :--- | :--- | :--- |
-| `peterhiroshi-hub.cyber-hq-radar` | `0.8.0` | All-in-one Cyberpunk x Matrix x Gundam/EVA MAGI Command OS & Full-Screen Rex War Room for Orca: topbar [COMMAND OS] <-> [REX WAR ROOM] switcher ([W]), 4 permanent EVA Synchro & RSI energy gauges, 3-column unoccluded Rex Mesh cockpit with live block trimmed tails, 3-core MAGI Triad, AT-Field hex radar, Matrix rain, [F] AUTO resolution fit & [D] FIT SCREEN / SCROLL 1:1, 12-color flat Squads, DEFCON HUD, Ops Feed, Alert Desk, Needs You Inspector, multi-host GPU gauges, OSC 7501, wallboard & deterministic WebCodecs CFR MP4 1080p export. |
+| `peterhiroshi-hub.cyber-hq-radar` | `0.9.0` | All-in-one Cyberpunk x Matrix x Gundam/EVA MAGI Command OS & Commander-Grade Rex War Room for Orca: topbar [COMMAND OS] <-> [REX WAR ROOM] switcher ([W]), 3D holographic octahedron core with Phase-Lock calibration & chevron beam conduits, Priority Decision Spotlight ([ORCA ↗], [REX.APP ↗], [(i) INSPECT]) with real Bot/Branch/Item attribution, 4 permanent EVA Synchro & RSI energy gauges, 3-column unoccluded Rex Mesh cockpit with trimmed block tails, [F] AUTO resolution fit & [D] FIT SCREEN / SCROLL 1:1, 12-color flat Squads, DEFCON HUD, Ops Feed, Alert Desk, Needs You Inspector, multi-host GPU gauges, OSC 7501, wallboard & deterministic WebCodecs CFR MP4 1080p export. |
 
 ## Publishing a New Plugin Release to This Catalog
 
