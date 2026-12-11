@@ -10,15 +10,112 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/peterhiroshi-hub/cyber-hq-radar.git",
-        "ref": "v0.7.0"
+        "ref": "v0.8.0"
       },
-      "description": "All-in-one Cyberpunk x Matrix x Gundam/EVA MAGI Command OS for Orca: 3-core MAGI Triad, AT-Field hex radar, flicker-free Synchro oscilloscope, Matrix rain, [F] AUTO resolution fit & [D] FIT SCREEN / SCROLL 1:1, 12-color flat Squads, DEFCON HUD, Ops Feed, Alert Desk, Needs You Inspector, multi-host GPU gauges, multi-host Rex terminal telemetry (OSC 7501, trimmed capture & RSI effectiveness drawer), wallboard & deterministic WebCodecs CFR MP4 1080p export.",
+      "description": "All-in-one Cyberpunk x Matrix x Gundam/EVA MAGI Command OS & Full-Screen Rex War Room for Orca: topbar [COMMAND OS] <-> [REX WAR ROOM] switcher ([W]), 4 permanent EVA Synchro & RSI energy gauges, 3-column unoccluded Rex Mesh cockpit with live block trimmed tails, 3-core MAGI Triad, AT-Field hex radar, Matrix rain, [F] AUTO resolution fit & [D] FIT SCREEN / SCROLL 1:1, 12-color flat Squads, DEFCON HUD, Ops Feed, Alert Desk, Needs You Inspector, multi-host GPU gauges, OSC 7501, wallboard & deterministic WebCodecs CFR MP4 1080p export.",
       "categories": [
         "panels",
         "commands",
         "integrations"
       ],
       "releases": [
+        {
+          "version": "0.8.0",
+          "commit": "6af1b2ed523e886390f370e42501545fdbdbeba1",
+          "contentHash": "6f6039f68464cebbdef7a9a0fb384ed5e41d6d3e0a9e4435e1e76de02560fb1a",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Cyber HQ Radar",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Cyber HQ Radar"
+            },
+            {
+              "kind": "commands",
+              "name": "Cyber HQ: Refresh Fleet Radar"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "HQ · Booting"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/peterhiroshi-hub.cyber-hq-radar/icon.png",
+              "alt": "Cyber HQ Radar",
+              "sha256": "db40659ec2b4af703284fc94c0dedbcef6ee673646b2263c1664faddb9c69f45",
+              "width": 512,
+              "height": 512
+            },
+            "cover": {
+              "path": "assets/peterhiroshi-hub.cyber-hq-radar/cover.webp",
+              "alt": "Cyber HQ Radar cockpit showing Gundam EVA MAGI Triad, AT-Field hex radar, Matrix rain, flat Squads, and 1-col GPU Host Pods",
+              "sha256": "dc46f5090718c0f6c46a8c7abdfeaac274703671d9b5679dcaae503f949bf231",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/peterhiroshi-hub.cyber-hq-radar/cover.webp",
+                "alt": "All-in-one 3-layer command wall with MAGI Consensus Triad, Engine Mix bar, Matrix rain, and 1-column GPU host gauges",
+                "sha256": "dc46f5090718c0f6c46a8c7abdfeaac274703671d9b5679dcaae503f949bf231",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/peterhiroshi-hub.cyber-hq-radar/screenshot-wallboard-active.webp",
+                "alt": "Steady-state ACTIVE OPS fullscreen wallboard showing emerald cyan holographic radar, Synchro oscilloscope and live conduits",
+                "sha256": "1c0d8116ab9ea35db69f447b99fa30e037bfa9a83edd8ed7970ccda79b047a2c",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/peterhiroshi-hub.cyber-hq-radar/screenshot-spotlight.webp",
+                "alt": "Interactive host spotlight pinning a GPU node to isolate its dispatching Bots and active CUDA worker conduits",
+                "sha256": "1da7157a134f94e8e740e3fb1bc0e7065a92fdd9e093010882b8957fdb1e3dcd",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/peterhiroshi-hub.cyber-hq-radar/screenshot-alert-inspector.webp",
+                "alt": "Alert Desk tab and slide-over Session Inspector showing live terminal tail, Needs You question options, and Bot chats",
+                "sha256": "cc930f3f04a0620ff8beff1bcb25795fb0babeda75bfa0c1f712a9a7ec21f509",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/peterhiroshi-hub.cyber-hq-radar/screenshot-ops-squad-colors.webp",
+                "alt": "Live Ops Feed state transition stream alongside anchored 12-color tactical Squad color palette and hex picker popover",
+                "sha256": "a567a4abc24ff0216fa09ed30d8122bf9daeeeca795bc66c4c2e9174fb2dcf36",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "MIT",
+          "repository": "https://github.com/peterhiroshi-hub/cyber-hq-radar",
+          "updatedAt": "2026-12-11T07:19:12.064Z"
+        },
         {
           "version": "0.7.0",
           "commit": "40105370eb590f7478e5f591165996f56a134b06",
