@@ -23,7 +23,7 @@ Once installed from this catalog, routine version updates from the same reposito
 
 | Plugin ID | Latest Version | Description |
 | :--- | :--- | :--- |
-| `peterhiroshi-hub.cyber-hq-radar` | `0.6.10` | All-in-one Cyberpunk x Matrix x Gundam/EVA MAGI Command OS for Orca: 3-core MAGI Triad, AT-Field hex radar, flicker-free Synchro oscilloscope, Matrix rain, [F] AUTO resolution fit & [D] FIT SCREEN / SCROLL 1:1, 12-color flat Squads, DEFCON HUD, Ops Feed, Alert Desk, Needs You Inspector, multi-host GPU gauges, wallboard & deterministic WebCodecs CFR MP4 1080p export. |
+| `peterhiroshi-hub.cyber-hq-radar` | `0.7.0` | All-in-one Cyberpunk x Matrix x Gundam/EVA MAGI Command OS for Orca: 3-core MAGI Triad, AT-Field hex radar, flicker-free Synchro oscilloscope, Matrix rain, [F] AUTO resolution fit & [D] FIT SCREEN / SCROLL 1:1, 12-color flat Squads, DEFCON HUD, Ops Feed, Alert Desk, Needs You Inspector, multi-host GPU gauges, multi-host Rex terminal telemetry (OSC 7501, trimmed capture & RSI effectiveness drawer), wallboard & deterministic WebCodecs CFR MP4 1080p export. |
 
 ## Publishing a New Plugin Release to This Catalog
 
