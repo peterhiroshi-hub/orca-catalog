@@ -1803,9 +1803,9 @@
       "source": {
         "kind": "git",
         "url": "https://github.com/peterhiroshi-hub/cyber-hq-3d.git",
-        "ref": "v0.1.0"
+        "ref": "v0.2.0"
       },
-      "description": "Standalone 3D Orca plugin powered by Sculta-3D WASM CAD and Three.js PBR: Gundam x EVA Mecha Command visualization, full multi-host & Rex 1.0.1 fleet telemetry, Knowledge & Capability Orbital Stations (LLM Wiki, Memory, Skills, MCP), and full Orca-kernel Bot & Team control + interactive Sculta-Pipe 3D Mecha Forge.",
+      "description": "Standalone 3D Orca plugin powered by Sculta-3D WASM CAD and Three.js Studio PBR: Gundam x EVA 3D Command Theater with PMREM IBL & Squad Hangar Sectors, 4-view UI (3D Theater, Fleet & Ops, Rex War Room, Sculta CAD Studio), multi-host & active Bot telemetry, Knowledge Orbitals, and full Orca-kernel control.",
       "categories": [
         "panels",
         "commands",
@@ -1813,9 +1813,9 @@
       ],
       "releases": [
         {
-          "version": "0.1.0",
-          "commit": "d5e8e761125b93a7db903fa962fdf63e4d9d7699",
-          "contentHash": "992858514ca90c67b2ab19ce9167bbd134e79f7dc065cb14b62f16be9db6f95f",
+          "version": "0.2.0",
+          "commit": "b7e66723c0ef5a7195130c9e4841ba4ae4aaad5c",
+          "contentHash": "fdde0a4ba386a607b508080de28380107916c1e305116a556074310503c784cd",
           "execution": "trusted-worker",
           "minimumOrca": "1.4.274",
           "name": "Cyber HQ 3D · Mecha Command OS",
@@ -1867,34 +1867,135 @@
             "cover": {
               "path": "assets/peterhiroshi-hub.cyber-hq-3d/cover.webp",
               "alt": "Cyber HQ 3D GeoFront command theater showing MAGI Triad, Gundam & EVA Bot Mechas, Compute Host Carriers, Plasma Conduits, and Knowledge Orbital Stations",
-              "sha256": "187da3982378be9294d1cb716253a8376cfe4077b09060ad6ac090dd76963f45",
+              "sha256": "753c77623f307e9dfd7b111f89174e1b5aae61500ebae9663623eaba6c83e10e",
               "width": 1600,
               "height": 1000
             },
             "screenshots": [
               {
                 "path": "assets/peterhiroshi-hub.cyber-hq-3d/cover.webp",
+                "alt": "Hybrid NERV x UC 3D Theater with Live Ops HUD, Host Carriers, Mecha Hangar, and Executive Brief",
+                "sha256": "753c77623f307e9dfd7b111f89174e1b5aae61500ebae9663623eaba6c83e10e",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/peterhiroshi-hub.cyber-hq-3d/screenshot-gundam.webp",
+                "alt": "Gundam UC Doctrine close-up inside the Mecha Hangar with Studio PBR lighting and Sculta CAD crease edges",
+                "sha256": "806ac807719bc222c643e7417867cc30bae3f98e8b5e2359f64de4b0e8484094",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/peterhiroshi-hub.cyber-hq-3d/screenshot-eva.webp",
+                "alt": "Fleet and Ops 2D Command Matrix showing GPU/CPU Host telemetry, active Workers, and Squads grid",
+                "sha256": "5a029d956fdf19be25686a0b3e3287b4bdd4a05111b2b062edddd5cc745546f6",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/peterhiroshi-hub.cyber-hq-3d/screenshot-rex.webp",
+                "alt": "Rex 1.0.1 War Room and OSC 7501 Cockpit with live terminal stream previews and two-step arm decisions",
+                "sha256": "2e941f1b135a9c5d96b48c1d4e80e89077b2897bb442fd34449edf43b2051c81",
+                "width": 1600,
+                "height": 1000
+              },
+              {
+                "path": "assets/peterhiroshi-hub.cyber-hq-3d/screenshot-forge.webp",
+                "alt": "Sculta CAD Studio showing pure-Rust WASM 3D PBR rendering, deterministic lint critic, feature inspector, and multi-format export",
+                "sha256": "73d144effdd357313eb74608b64172185fd895e7a9fc712a5581b53148341ded",
+                "width": 1600,
+                "height": 1000
+              }
+            ]
+          },
+          "license": "GPL-3.0-or-later",
+          "repository": "https://github.com/peterhiroshi-hub/cyber-hq-3d",
+          "updatedAt": "2026-12-14T09:59:48.272Z"
+        },
+        {
+          "version": "0.1.0",
+          "commit": "d5e8e761125b93a7db903fa962fdf63e4d9d7699",
+          "contentHash": "992858514ca90c67b2ab19ce9167bbd134e79f7dc065cb14b62f16be9db6f95f",
+          "execution": "trusted-worker",
+          "minimumOrca": "1.4.274",
+          "name": "Cyber HQ 3D · Mecha Command OS",
+          "contributes": [
+            {
+              "kind": "panels",
+              "name": "Cyber HQ 3D"
+            },
+            {
+              "kind": "commands",
+              "name": "Cyber HQ 3D: Refresh Fleet & Models"
+            },
+            {
+              "kind": "commands",
+              "name": "Cyber HQ 3D: Open Fullscreen 3D Command Wall"
+            },
+            {
+              "kind": "events",
+              "name": "agent.status.changed"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.created"
+            },
+            {
+              "kind": "events",
+              "name": "workspace.removed"
+            },
+            {
+              "kind": "statusBarItems",
+              "name": "HQ3D · Booting"
+            }
+          ],
+          "capabilities": [
+            "workspace:read",
+            "workspace:write",
+            "agent:read",
+            "storage:own",
+            "settings:own"
+          ],
+          "images": {
+            "icon": {
+              "path": "assets/peterhiroshi-hub.cyber-hq-3d/v0.1.0/icon.png",
+              "alt": "Cyber HQ 3D · Mecha Command OS",
+              "sha256": "ccda26ccd0bc27a5099ee76b946e511bed3cfbe556fd47e1384c6144765f3d33",
+              "width": 256,
+              "height": 256
+            },
+            "cover": {
+              "path": "assets/peterhiroshi-hub.cyber-hq-3d/v0.1.0/cover.webp",
+              "alt": "Cyber HQ 3D GeoFront command theater showing MAGI Triad, Gundam & EVA Bot Mechas, Compute Host Carriers, Plasma Conduits, and Knowledge Orbital Stations",
+              "sha256": "187da3982378be9294d1cb716253a8376cfe4077b09060ad6ac090dd76963f45",
+              "width": 1600,
+              "height": 1000
+            },
+            "screenshots": [
+              {
+                "path": "assets/peterhiroshi-hub.cyber-hq-3d/v0.1.0/cover.webp",
                 "alt": "Cyber HQ 3D command overview with MAGI Core, inner Bot Mecha hangar ring, outer Compute Host Carriers, active Plasma Conduits, and high-orbit Knowledge Stations",
                 "sha256": "187da3982378be9294d1cb716253a8376cfe4077b09060ad6ac090dd76963f45",
                 "width": 1600,
                 "height": 1000
               },
               {
-                "path": "assets/peterhiroshi-hub.cyber-hq-3d/screenshot-gundam.webp",
+                "path": "assets/peterhiroshi-hub.cyber-hq-3d/v0.1.0/screenshot-gundam.webp",
                 "alt": "Gundam UC doctrine close-up inside the Mecha Hangar showing V-fin Command and Assault mobile suits, emerald Psycho-Frame glow, and orbital telemetry",
                 "sha256": "d1aadb5cc781eef2d0a474ecfd8541aaa196881bdeadfeaa1347bced3adb31b3",
                 "width": 1600,
                 "height": 1000
               },
               {
-                "path": "assets/peterhiroshi-hub.cyber-hq-3d/screenshot-eva.webp",
+                "path": "assets/peterhiroshi-hub.cyber-hq-3d/v0.1.0/screenshot-eva.webp",
                 "alt": "EVA NERV doctrine amber and crimson Central Dogma GeoFront alongside the Bots and Teams Squad Manager drawer",
                 "sha256": "62bac519ff5d11b06157f18c10b54a6dc764d808efcd2a62fa6b5cd2032402f9",
                 "width": 1600,
                 "height": 1000
               },
               {
-                "path": "assets/peterhiroshi-hub.cyber-hq-3d/screenshot-forge.webp",
+                "path": "assets/peterhiroshi-hub.cyber-hq-3d/v0.1.0/screenshot-forge.webp",
                 "alt": "Interactive Sculta-Pipe 3D Mecha Forge compiling parametric watertight CAD blueprints via sculta-3d WASM with real-time Three.js preview",
                 "sha256": "bac6238e58f46ef5af3e757d41f1b2d04a405b8ea933544217bc388f0c85223e",
                 "width": 1600,
